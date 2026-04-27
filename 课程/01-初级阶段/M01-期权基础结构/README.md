@@ -44,10 +44,10 @@
 - **为什么 OTM 的权利金全是时间价值？** 因为它现在还没“进场”，它值钱仅仅是因为“未来有可能进场”。
 
 ## 6. 到期收益图 (Payoff Diagrams) 公式
-- **Long Call**: \( \max(S_T - K, 0) - C \)
-- **Short Call**: \( C - \max(S_T - K, 0) \)
-- **Long Put**: \( \max(K - S_T, 0) - P \)
-- **Short Put**: \( P - \max(K - S_T, 0) \)
+- **Long Call**: $ \max(S_T - K, 0) - C $
+- **Short Call**: $ C - \max(S_T - K, 0) $
+- **Long Put**: $ \max(K - S_T, 0) - P $
+- **Short Put**: $ P - \max(K - S_T, 0) $
 
 ---
 **核心直觉：**

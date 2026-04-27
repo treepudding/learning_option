@@ -24,16 +24,16 @@ Greeks 是期权交易的“仪表盘”，但它们不是孤立的数字，而�
 *   **特性**：Call 的 Delta 在 0 到 1 之间；Put 的 Delta 在 -1 到 0 之间。
 
 ### Gamma (加速度) 与 Delta 的联动推导
-当股价从 \(S\) 变为 \(S + \Delta S\) 时，新的 Delta 可以近似表示为：
-\[ \text{Delta}_{\text{new}} \approx \text{Delta}_{\text{old}} + \text{Gamma} \cdot \Delta S \]
+当股价从 $S$ 变为 $S + \Delta S$ 时，新的 Delta 可以近似表示为：
+$$ \text{Delta}_{\text{new}} \approx \text{Delta}_{\text{old}} + \text{Gamma} \cdot \Delta S $$
 **案例**：你持有 1 张 ATM Call，Delta = 0.5，Gamma = 0.1。
-- 若股价上涨 1 元：新的 Delta \(\approx 0.6\)。你变得“更看涨”了。
-- 若股价下跌 1 元：新的 Delta \(\approx 0.4\)。你变得“没那么看涨”了。
+- 若股价上涨 1 元：新的 Delta $\approx 0.6$。你变得“更看涨”了。
+- 若股价下跌 1 元：新的 Delta $\approx 0.4$。你变得“没那么看涨”了。
 *结论*：Gamma 是买方的朋友，它让你在涨的时候赚得更快，在跌的时候亏得更慢。
 
 ### Theta (时间损耗) 的非线性
 对于 ATM 期权，Theta 的衰减公式近似与时间平方根成反比：
-\[ \text{Theta} \propto -\frac{\sigma S}{2\sqrt{T-t}} \]
+$$ \text{Theta} \propto -\frac{\sigma S}{2\sqrt{T-t}} $$
 *案例*：一张 90 天到期的期权，前 60 天可能只损耗了 30% 的时间价值，而最后 30 天会损耗掉剩下的 70%。
 *警告*：这就是为什么“买入虚值期权博反弹”在临近到期时极度危险。
 

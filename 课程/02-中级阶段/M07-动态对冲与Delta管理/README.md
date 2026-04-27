@@ -28,8 +28,8 @@
 
 ## 3. Gamma vs Theta 权衡公式
 在 Delta 中性组合中：
-\[ \text{损益} \approx \frac{1}{2}\text{Gamma} \cdot (\Delta S)^2 + \text{Theta} \cdot \Delta t \]
-*   如果你是 **Long Gamma**：你希望波动足够大，让 \(\frac{1}{2}\text{Gamma} \cdot (\Delta S)^2\) 覆盖掉 Theta 损耗。
+$$ \text{损益} \approx \frac{1}{2}\text{Gamma} \cdot (\Delta S)^2 + \text{Theta} \cdot \Delta t $$
+*   如果你是 **Long Gamma**：你希望波动足够大，让 $\frac{1}{2}\text{Gamma} \cdot (\Delta S)^2$ 覆盖掉 Theta 损耗。
 
 ## 4. 案例分析：对冲频率的陷阱
 - **高频对冲**：你像个强迫症，股价动 0.1 元你就对冲。

@@ -18,18 +18,18 @@
 ## 3. 微积分基础 (Calculus)
 *   **导数与偏导数**：Greeks（希腊字母）本质上就是期权价格对不同变量（股价、时间、波动率）的偏导数。
 *   **泰勒展开 (Taylor Expansion) 推导**：
-    理解期权价格 \(V(S, t)\) 的微小变化 \(\Delta V\)：
-    \[ \Delta V \approx \frac{\partial V}{\partial S}\Delta S + \frac{1}{2}\frac{\partial^2 V}{\partial S^2}(\Delta S)^2 + \frac{\partial V}{\partial t}\Delta t \]
+    理解期权价格 $V(S, t)$ 的微小变化 $\Delta V$：
+    $$ \Delta V \approx \frac{\partial V}{\partial S}\Delta S + \frac{1}{2}\frac{\partial^2 V}{\partial S^2}(\Delta S)^2 + \frac{\partial V}{\partial t}\Delta t $$
     对应到 Greeks：
-    \[ \Delta V \approx \text{Delta} \cdot \Delta S + \frac{1}{2}\text{Gamma} \cdot (\Delta S)^2 + \text{Theta} \cdot \Delta t \]
+    $$ \Delta V \approx \text{Delta} \cdot \Delta S + \frac{1}{2}\text{Gamma} \cdot (\Delta S)^2 + \text{Theta} \cdot \Delta t $$
     *推导意义*：这解释了为什么 Delta 只能捕捉线性风险，而 Gamma 捕捉的是股价大幅跳动带来的非线性收益（凸性收益）。
 
 ## 4. 随机过程 (Stochastic Processes)
 *   **几何布朗运动 (GBM) 公式**：
-    \[ dS_t = \mu S_t dt + \sigma S_t dW_t \]
-    *   \(\mu S_t dt\)：确定性的漂移项（预期收益）。
-    *   \(\sigma S_t dW_t\)：随机的扩散项（风险/波动）。
-    *推导意义*：这是 BSM 模型的核心假设，它保证了股价 \(S_t\) 永远不会为负。
+    $$ dS_t = \mu S_t dt + \sigma S_t dW_t $$
+    *   $\mu S_t dt$：确定性的漂移项（预期收益）。
+    *   $\sigma S_t dW_t$：随机的扩散项（风险/波动）。
+    *推导意义*：这是 BSM 模型的核心假设，它保证了股价 $S_t$ 永远不会为负。
 
 ## 5. 案例分析：线性 vs 非线性
 **场景**：标的股票 A 现价 100 元。
